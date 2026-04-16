@@ -1,0 +1,111 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Abrí esto cuando ❤️</title>
+
+<style>
+  body {
+    background-color: #1a1a1a;
+    color: white;
+    font-family: Arial;
+    text-align: center;
+    padding-top: 40px;
+  }
+
+  h1 {
+    color: #ff4d6d;
+  }
+
+  button {
+    display: block;
+    margin: 8px auto;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    background-color: #ff4d6d;
+    color: white;
+    font-size: 15px;
+    width: 250px;
+  }
+
+  #mensaje {
+    margin-top: 25px;
+    font-size: 18px;
+    padding: 0 20px;
+  }
+</style>
+</head>
+
+<body>
+
+<h1>Abrí esto cuando... 💖</h1>
+
+<button onclick="mostrar('extrañas')">Me extrañes</button>
+<button onclick="mostrar('triste')">Estés triste</button>
+<button onclick="mostrar('feliz')">Estés feliz</button>
+<button onclick="mostrar('noche')">No puedas dormir</button>
+<button onclick="mostrar('nerviosa')">Estés nerviosa</button>
+<button onclick="mostrar('indecisa')">Estés indecisa</button>
+<button onclick="mostrar('mal')">Te hagan sentir mal</button>
+<button onclick="mostrar('llorando')">Estés llorando</button>
+<button onclick="mostrar('enojada')">Estés enojada</button>
+<button onclick="mostrar('estresada')">Estés estresada</button>
+<button onclick="mostrar('intranquila')">Estés intranquila</button>
+
+<p id="mensaje"></p>
+
+<script>
+function mostrar(tipo) {
+  let texto = "";
+
+  if (tipo === "extrañas") {
+    texto = "tranquila beba, aunque estemos lejitos yo toy contigo y extrñandote mashh.";
+  }
+
+  if (tipo === "triste") {
+    texto = "ya no tes tiste mi vida, nunca olvides que yo toy tonitgo simpre, y puedesh contar conmigo para lo que sea. 🫂";
+  }
+
+  if (tipo === "feliz") {
+    texto = "Me encanta saber que estás feliz, quiero que siempre sea asi, porque tu felicidad es la mia tambien 💖";
+  }
+
+  if (tipo === "noche") {
+    texto = "Si no podés dormir, llamame, mandame mensaje, voy a estar contigo. 🌙";
+  }
+
+  if (tipo === "nerviosa") {
+    texto = "Tranquila, respirá... todo va a salir bien, yo estoy contigo 💕";
+  }
+
+  if (tipo === "indecisa") {
+    texto = "Confío en vos y en lo que elijas, porque sos increíble tomando decisiones 💖";
+  }
+
+  if (tipo === "mal") {
+    texto = "No dejes que nadie te haga sentir menos, sos una persona hermosa y valés muchísimo ❤️";
+  }
+
+  if (tipo === "llorando") {
+    texto = "tranquilita mi vida, respira profundo, y desahogate conmig 🫂❤️";
+  }
+
+  if (tipo === "enojada") {
+    texto = "Respirá un poquito, todo pasa, y yo sigo acá para vos pase lo que pase💕";
+  }
+
+  if (tipo === "estresada") {
+    texto = "Descansá un poco, no tenés que poder con todo, yo estoy aqui para ayudarte y apoyarte en todo 💖";
+  }
+
+  if (tipo === "intranquila") {
+    texto = "Todo va a estar bien, te lo prometo, relajate y calmate, yo estoy para tiiii ❤️";
+  }
+
+  document.getElementById("mensaje").innerText = texto;
+}
+</script>
+
+</body>
+</html>
